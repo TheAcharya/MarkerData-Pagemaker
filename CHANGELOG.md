@@ -1,5 +1,15 @@
 # Changelog
 
+### 1.1.1
+
+**🎉 Released:**
+- 4th March 2026
+
+**🔨 Improvements:**
+- Updated footer year
+
+---
+
 ### 1.1.0
 
 **🎉 Released:**
